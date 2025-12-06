@@ -1,0 +1,4 @@
+gamemodes/*.amx
+gamemodes/*.xml
+bans.json
+log.txt
